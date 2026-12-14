@@ -30,7 +30,7 @@ prost-build = "0.14.4"
 # A Protobuf compiler in Rust: no protoc to install, here or in CI.
 protox = "0.10.0"
 # CEL for viewport filters; without its date and time-zone support.
-cel = { version = "0.15.0", default-features = false, features = ["regex"] }
+cel = { version = "0.16.1", default-features = false, features = ["regex"] }
 arrow-array = "60.0.0"
 arrow-schema = "60.0.0"
 parquet = { version = "60.0.0", default-features = false, features = ["arrow", "zstd"] }
@@ -51,12 +51,12 @@ fusion-persistence-pg = { path = "crates/fusion-persistence-pg" }
 fusion-egui-theme = { path = "crates/fusion-egui-theme" }
 fusion-egui-dock = { path = "crates/fusion-egui-dock" }
 fusion-ui-egui = { path = "crates/fusion-ui-egui" }
-egui = "0.37.0"
-eframe = { version = "0.37.0", features = ["persistence"] }
-egui_tiles = "0.18.0"
+egui = "0.38.0"
+eframe = { version = "0.38.0", features = ["persistence"] }
+egui_tiles = "0.19.0"
 # Tables only: no image or file loaders.
-egui_extras = { version = "0.37.0", default-features = false }
-egui_kittest = "0.37.0"
+egui_extras = { version = "0.38.0", default-features = false }
+egui_kittest = "0.38.0"
 js-sys = "0.3.106"
 wasm-bindgen = "0.2.129"
 wasm-bindgen-futures = "0.4.79"
